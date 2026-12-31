@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://demo/meadow.gd" id="1_meadow"]
+[ext_resource type="Script" path="res://addons/swarm_slots/swarm_slots.gd" id="2_slots"]
+
+[node name="Meadow" type="Node2D"]
+script = ExtResource("1_meadow")
+
+[node name="SwarmSlots" type="Node" parent="."]
+script = ExtResource("2_slots")
